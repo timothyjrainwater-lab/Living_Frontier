@@ -1,10 +1,10 @@
 # 32A — Universal blueprints and construction projects
 
-**Status:** Qualification, layers, D′, and **Adaptive B** ratified 2026-12-19 (Asia/Shanghai). Commerce, engineer profession, terrain stamp, exact module catalogs, and join rules remain OPEN.
+**Status:** Qualification, layers, D′, Adaptive **B**, **commerce**, and **circulation** ratified 2026-12-19 (Asia/Shanghai). Copying costs, document formats, pricing, exact provenance windows, engineer **skill**, terrain stamp, module catalogs, and join rules remain OPEN.
 
 **Operator close:** combine Space Engineers **reproduction**, Factorio **modular construction**, and RimWorld **delegated labor**. Do **not** introduce autonomous architectural design (Adaptive C deferred). Embedded AI models are **not** required.
 
-Listing this chapter does not ratify 01.08, 01.18, or any module BOM.
+Listing this chapter does not ratify 01.08, module BOMs, or Knowledge (Architecture and Engineering). **01.18** continuity is law; this file is a customer.
 
 ## What B is
 
@@ -56,6 +56,8 @@ Research ≠ LF law. Operator selected the **combination**. No cited game alread
 8. **Example module names are not a catalog.** Entrance / deck / support / railing / exit illustrate the **class**. Exact modules, sizes, materials, and joins are OPEN.
 9. **Furnishing layers:** the on/off table below is already law. What furniture is *in* a layer is authorship, not a new vote.
 10. **N copies = N projects.** Shortage completes **k < N** or partial instances, never a timer-fill.
+11. **“The AI uses your infrastructure”** is **demand + document + 01.08 + D′**, not invention and not a shop unlock.
+12. **Selling the document moves that copy.** Design identity is not a second free document.
 
 ## 1. Blueprint creation
 
@@ -152,7 +154,7 @@ The game **begins** with authored blueprints sufficient for procedural settlemen
 
 The player expands the library by developing and qualifying personal designs (discrete copies and, when joins are declared, infrastructure modules).
 
-NPCs reproduce designs **available to them**, subject to skills, resources, meeting priorities, and the physical site. Unavailability is **permission / access**, not I.00 physics.
+NPCs reproduce designs **available to them**. Availability is **possession of a document** (or an authored seed copy in that settlement), subject to skills, resources, meeting priorities, 01.18 demand, and the physical site. Unavailability is **permission / access**, not I.00 physics. Knowledge is not a lock on stacking logs.
 
 ## 6. Construction failure (D′)
 
@@ -172,6 +174,57 @@ The blocker system governs **all** blueprint projects. Resume when the **conditi
 
 No endless placement-and-failure loops. No automated completion without resources.
 
+## 7. Blueprint commerce (tradable goods)
+
+Qualified blueprints are **tradable goods** under [01.18](../volume-I/01.18-physical-economic-continuity.md).
+
+No specialized intellectual-property or licensing system. There is no patent, DRM, or shop unlock that grants a design without a **document**.
+
+The circulating object is a **physical document** (format OPEN). It occupies inventory, has mass when 01.02 needs it (numbers OPEN), and moves by haul and trade.
+
+**Two identities:**
+
+| Identity | What it is |
+| --- | --- |
+| **Design** | The qualified plan (creator, version, BOM, layers). Shared by copies. |
+| **Document** | This piece of paper/tablet/book. One holder. Selling it **moves this copy**. |
+
+Spreading a design requires **additional documents** produced by an **authored copy process**. Copying **costs**, physical formats, and prices remain OPEN. Selling your only copy leaves you without that document.
+
+A shop does not restock blueprints on a timer (01.18).
+
+## 8. Circulation (living economy, not a shop feature)
+
+Player-created blueprints participate in **autonomous economic circulation**. NPCs may acquire and reproduce them when they meet **existing** needs and construction requirements.
+
+Approved scenario class (not a scripted quest):
+
+1. You construct and qualify a superior blacksmith workshop.
+2. You sell **a document** of that design to a merchant.
+3. The merchant **transports** it (incoming ≠ arrived).
+4. A craftsman **purchases** that document.
+5. The settlement treats the design as meeting an **authored industrial need** (demand + meeting + 01.08 + D′). This is **library lookup**, not Adaptive C.
+6. Local workers acquire materials and construct it.
+7. Years later you recognize the design. Lineage may do the same. That is Sanctuary–Fractal through material culture: the contribution persists without your presence.
+
+Every step is commerce, transportation, inventory, project selection, labor, construction. **No architect AI.**
+
+## 9. Provenance (direction; windows OPEN)
+
+Retain a **compact** record. Do not keep every mundane handshake (Q04).
+
+**Recommended fields (not a retention formula):**
+
+- Original creator.
+- Design identity and version.
+- Origin settlement.
+- Date of qualification (`t`).
+- Current document holder.
+- Significant transfers and copies.
+- Structures constructed from the design.
+
+Different physical copies have **individual document identities** and reference the **same design**. Significant transactions and completed structures are enough for historical continuity. Exact retention and copying mechanics remain OPEN.
+
 ## Scope table (operator)
 
 | Capability | Scope |
@@ -181,7 +234,9 @@ No endless placement-and-failure loops. No automated completion without resource
 | NPC blueprint reproduction | Include (library + meeting + D′) |
 | Repeatable modular infrastructure | Include (declared modules + joins + 01.08) |
 | Site and structural validation | Include (01.08 customer; 01.08 text still due) |
-| Physical supply chains | Include (requests, not seizure) |
+| Physical supply chains | Include (requests, not seizure; 01.18) |
+| Tradable blueprint documents | Include (no IP/licensing) |
+| NPC circulation of player designs | Include (need + document + 01.08 + D′) |
 | Autonomous architectural invention | **Defer** (C) |
 | Embedded AI models | **Not required** |
 
@@ -192,11 +247,11 @@ Applicable to the **blueprint/project** loop, not to every chair recipe.
 1. **What:** A qualified plan plus a site project that spends real labor and mass.
 2. **Why:** Reproduction and settlement building without an architect AI.
 3. **Origin:** Authored seed, or a completed valid player-built instance.
-4. **Who:** Player save/place/self-build; NPCs only on available designs under meeting assignment.
-5. **Prerequisites:** 01.08 pass on source; layers chosen; for infrastructure, join-legal module set.
-6. **Materials:** BOM on the blueprint; live spend on the project.
-7. **Skills:** Construction skills as later Volume III; missing skill = D′ labor request. Numbers OPEN.
-8. **Actions:** Save, place/preview, confirm project, self-labor, delegate, halt, reassess.
+4. **Who:** Player save/place/self-build/trade; NPCs who **hold a document** (or authored seed) under meeting assignment.
+5. **Prerequisites:** 01.08 pass on source; layers chosen; for infrastructure, join-legal module set; for NPC copy-build, a document **here**.
+6. **Materials:** BOM on the blueprint; live spend on the project. Document copy spend OPEN.
+7. **Skills:** Construction skills as later Volume III; A&E skill **OPEN**. Missing skill = D′ labor request.
+8. **Actions:** Save, place/preview, confirm project, self-labor, delegate, halt, reassess, **trade/haul document**, copy when authored.
 9. **Duration:** Labor on `t` (01.03); no freeze-complete. Rates OPEN.
 10. **Outcomes:** 01.08 on the placed whole; D′ otherwise.
 11. **Success/fail:** Valid standing instance vs cannot-begin / fail / suspend. Preview is none of these.
@@ -204,10 +259,10 @@ Applicable to the **blueprint/project** loop, not to every chair recipe.
 13. **Produce/consume:** Consumes BOM + stamina; produces a structure or a failed/partial instance. Preview produces neither.
 14. **XP:** Use-based construction practice when Volume III exists. Not a blueprint-XP cheat. OPEN until Ch 09.
 15. **NPCs:** Same physics; meeting-gated **projects**; I.00 parity on the labor itself.
-16. **Depends on:** 01.00–01.03A, 01.08 (unwritten), 01.18 (unwritten), Q19, Q08, I.00, D′.
+16. **Depends on:** 01.00–01.03A, 01.08 (unwritten), **01.18**, Q19, Q08, I.00, D′.
 17. **Accelerated time:** Labor continues on `t` at the chosen rate; freeze when the app is closed; no skip-to-complete without the work existing on `t`.
 18. **Boundaries:** Ruin save illegal; stretch illegal; no combination → stop/reroute/wait; overlapping reservation OPEN.
-19. **Retain:** Blueprint document; project state; blocker reason; finished instance as world objects. Not every failed preview (Q04).
+19. **Retain:** Design identity; document identity; compact provenance (windows OPEN); project state; finished instances. Not every failed preview or mundane handshake (Q04).
 20. **Validate:** Tests below. 01.08 tests live in 01.08 when written.
 
 ## Tests
@@ -226,6 +281,10 @@ Applicable to the **blueprint/project** loop, not to every chair recipe.
 | T10 | Labor finishes; 01.08 fails | Instance **remains**; not a qualification source; reassess |
 | T11 | NPC lacks the manuscript; timber is in reach | May still stack logs by hand (I.00). Will **not** spawn that blueprint’s project |
 | T12 | Narrow-river qualified bridge stamped on a wide river | **Not portable.** Treat as new site; T6 if nothing fits |
+| T13 | Sell the only document of a design | Buyer holds it; seller **does not** keep that copy |
+| T14 | Shop timer; no copy process, no shipment | **No** new blueprint documents (01.18 E1) |
+| T15 | Merchant still on the road with the document | Destination cannot build from it until it **arrives** |
+| T16 | Town has demand and a legal site, holds the document | May start a 32A project. May **not** invent a better plan |
 
 ## Closure (this slice)
 
@@ -233,10 +292,10 @@ Applicable to the **blueprint/project** loop, not to every chair recipe.
 | --- | --- |
 | Mechanical | Preview ≠ build. D′ named. C firewall stated. 01.08 still a dependency |
 | NPC parity | Same physics; meeting is permission to run a **project**, not a second physics |
-| Resource conservation | Preview spends 0. Build spends BOM. Fail does not delete mass |
+| Resource conservation | Preview spends 0. Build spends BOM. Fail does not delete mass. Documents obey 01.18 |
 | Reference integrity | Factorio parameters not used as span. Authorship-order **B→C→A** is **not** this Adaptive B |
-| Validation coverage | T1–T12. Module BOMs and 01.08 numeric tests OPEN |
-| Material / recipe / economic | **Not** closed. Seed library and chair/road loops still due |
+| Validation coverage | T1–T16. Module BOMs and 01.08 numeric tests OPEN |
+| Material / recipe / economic | Continuity law in 01.18. Seed library, prices, copy process still due |
 
 ## Still OPEN (do not fill here)
 
@@ -245,8 +304,10 @@ Applicable to the **blueprint/project** loop, not to every chair recipe.
 - Road **alignment** / path geometry.
 - Optional furnishing and workshop **catalogs** (layer switches are law).
 - Terrain-**capture** vs condition-only (prep tasks remain law; stamp is not).
-- Blueprint commerce / manuscripts (how “available” spreads).
-- Engineer profession / parameterized envelopes.
+- Copying **process, costs, formats**; prices.
+- Exact provenance **retention windows** (recommended fields are direction).
+- Knowledge (Architecture and Engineering) vs crafts-only — [report](../reports/architecture-engineering-skill.md).
+- Engineer **profession** / parameterized envelopes.
 - Placed-project **volume reservation**.
 - D′ retry **timers** (classes are law).
-- 01.08 structural rules; 01.18 transformation accounting.
+- 01.08 structural rules.

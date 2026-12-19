@@ -12,5 +12,6 @@ Authorship step 1 of [authorship-order](../00-governance/authorship-order.md).
 | [01.03A Stamina clocks](01.03A-stamina-clocks.md) | Structure ratified |
 | [Breath](breath.md) | Model D ratified |
 | [Q19 Roads](Q19-roads-and-stamina.md) | Direction ratified |
+| [01.18 Physical economic continuity](01.18-physical-economic-continuity.md) | Continuity ratified; prices/rates OPEN |
 
 Chapter 02 (universal mechanical resolution) is still a documentation map, not third-pass law, except as I.00 already covers intent resolution.

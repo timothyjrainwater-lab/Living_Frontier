@@ -13,6 +13,7 @@ Emergent systems: a world in which bridges can be built, not a bridge DLC. I.00;
 - Undermining an occupied building: **verb** allowed; **cave-in outcome** OPEN. Do not ship floating earth or a full geotech sim.
 - Water: presence + swim/breath. Not a fluid engine.
 - Bridge still needs a **structure-type entry** as a customer of universal laws when a loop needs a crossing. Adaptive **B** (2026-12-19) allows that entry as a **module library + joins**, not as invented architecture. Catalog still due.
+- Goods obey **01.18** (2026-12-19): no timer-restock; sale ≠ consumption. Volume IX does not get a second conservation law.
 - Specialized dams/canals/ports: not individually ratified.
 
 Reference matrix in R07 is Law 0 **targets**, not adopted rules.

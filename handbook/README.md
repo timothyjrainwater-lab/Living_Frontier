@@ -11,5 +11,7 @@ Start at [00-governance/decision-register.md](00-governance/decision-register.md
 | [00-governance/open-register.md](00-governance/open-register.md) | Do not fill silently |
 | [00-governance/volume-map.md](00-governance/volume-map.md) | 12 × 44 index |
 | [volume-I/](volume-I/) | Universal mechanical laws (in progress) |
-| [volume-X/32A-blueprints-and-projects.md](volume-X/32A-blueprints-and-projects.md) | Blueprints (B ratified; catalogs OPEN) |
+| [volume-I/01.18-physical-economic-continuity.md](volume-I/01.18-physical-economic-continuity.md) | Goods: origin, existence, destination |
+| [volume-X/32A-blueprints-and-projects.md](volume-X/32A-blueprints-and-projects.md) | Blueprints (B + commerce; catalogs OPEN) |
+| [reports/architecture-engineering-skill.md](reports/architecture-engineering-skill.md) | A&E skill — OPEN, recommend A |
 | [reports/ODR-07-summary.md](reports/ODR-07-summary.md) | Report 07 bindings |
