@@ -1,0 +1,27 @@
+# Decision register
+
+Ratified foundational law only. Chat is not a substitute for this file. Dates are Asia/Shanghai (UTC+8) conversation time, 2026-12-18–19.
+
+| ID | Decision | Status |
+| --- | --- | --- |
+| G | Private GitHub `timothyjrainwater-lab/Living_Frontier` is the sole authoritative handbook. Origin optional mirror. Local clones working copies. PRs for amendments. Operator final authority. | Ratified 2026-12-19 |
+| Law 0 / 0.1 | Reference-first; research then operator decision. | Ratified |
+| Q21 | Foundational handbook via closed loops **before** implementation. No game code this phase. Chair first manufactured loop, roads second. 12 volumes = index, not v0.1 inventory. | Ratified |
+| Q20 | Specify behavior independently of The Table / other code. Reuse only after inspection. Architecture > preserving code. | Ratified |
+| Units C | Box: metre, kilogram, second; area m²; volume m³. Display may change; state may not. Player unit preference **not** ratified. Combat “rounds” as display do not create Ch 37 rounds. Precision/rounding OPEN. | Ratified |
+| 01.03 | One world clock `t` in seconds. Frozen while the app is closed. Variable speed, activity skip with disclosure, blackout. Lineage switch does not rewind `t`. Calendar shape OPEN. | Ratified |
+| 01.03A | One stamina model, three clocks: **burst**, **shift**, **journey**. Con = capacity. Nutrition = performance above Q08 baseline, not starvation. Coupling formulas OPEN. | Ratified |
+| Breath D | Air is **not** burst stamina. Con = air capacity. Swim skill = movement efficiency. Exertion/load change **rate**. Refill only with breathable air at the **airway**. Rest underwater → basal spend, no refill. Head-up shallows: no dive clock. Numbers/drown sequence OPEN. | Ratified |
+| 01.02 three conditions | Within carry cap: move, continuous encumbrance. Beyond **carry** cap: unsupported locomotion **impossible**. Beyond **lift** cap: object not lifted (attempt spend per action spec). Lift ≠ walk. Magic may change effective capacity; expiry may immobilize. Drop still legal when immobile. Numbers OPEN. | Ratified |
+| I.00 | Feasibility ≠ permission ≠ world response. Four resolutions (cannot begin / fail / succeed / unauthored gap). Detectable events are physics (licensed cutter as noisy as thief). Knowledge is not a lock. NPC parity. Q04 retention (not every intent forever). | Ratified |
+| Excavation | Physically feasible anywhere. Claim radius is not a lock. Capability ≠ permission. Spatial **storage** OPEN. Heightmap-**only** rejected as insufficient for overburden. Voxels not selected. | Ratified |
+| Q19 | Roads change stamina **spend**, not a settlement multiplier. No mandatory maintenance. Stonecutting real; quarry ≠ paving; haul to site. Animals on same stamina; breeding **may** select Con (inheritance OPEN). | Ratified |
+| Nutrition Q08 | Unfed = baseline; no starvation death. Two solids + one liquid; ~6 tiers. Labor uses **this** system, not a build-speed buff. | Ratified |
+| Construction | Modular, material-grounded units with mass. Above-ground material-dependent support (Valheim/Enshrouded **class**). Geological cave-in OPEN. Dams/canals/ports not individually ratified. | Ratified |
+| 32A blueprints | Player-created executable blueprint only from a **completed, structurally valid, player-constructed** instance. Authored shipped blueprints pre-qualified for history. Selectable layers: structure (always); furniture / workshop gear / **prep tasks** (not voxel stamp) optional. Qualification ≠ portability. | Ratified |
+| 32A D′ | Named blockers. Resume on **condition change**, not tick-retry. Shortage = **request**, not seizure. Managers organize **within** meeting priorities. Structural fail: suspend, reassess, no auto-retry. | Ratified |
+| Adaptive | **OPEN** — A exact / B declared-module tiling / C autonomous engineering. Recommendation on record: **B** with declared bays. **Not ratified.** | OPEN |
+| Authorship | B→C→A: Volume I, then III–IV, then wooden chair, then roads. Index ≠ inventory. No game code. | Ratified |
+| Multiplayer | Out of scope. | Ratified (Q09) |
+
+See volume files for tests and bounds. See [`open-register.md`](open-register.md) for the rest.
