@@ -6,7 +6,7 @@ This repository is the **single authoritative handbook**. Chat is not canon. Dri
 
 | Role | Responsibility |
 | --- | --- |
-| **Private GitHub `timothyjrainwater-lab/Living_Frontier`** | Sole authoritative handbook (designated; see bootstrap below) |
+| **Private GitHub `timothyjrainwater-lab/Living_Frontier`** | Sole authoritative handbook |
 | Cursor | Primary research and authorship |
 | Aegis | Independent review, reconciliation, validation |
 | Origin | Optional mirror — never a second handbook |
@@ -25,7 +25,7 @@ See [`handbook/00-governance/architecture-G.md`](handbook/00-governance/architec
 - Protect `main`. Land handbook changes through reviewable pull requests after bootstrap.
 - Origin may **mirror**. Do not maintain two handbooks.
 
-**Bootstrap status:** GitHub `Living_Frontier` has **not** been created yet from this environment (no GitHub write token here). Origin was verified **empty** (initialize commit, empty tree) — nothing to lose. This tree is the migrate payload. Finish G with the steps in [`handbook/00-governance/provenance.md`](handbook/00-governance/provenance.md).
+**Bootstrap status:** GitHub holds commit `f77fc9f` (26 files, private). Origin was empty before that payload — nothing lost. Protect `main` next. See [`handbook/00-governance/provenance.md`](handbook/00-governance/provenance.md).
 
 ## How to read this ledger
 
@@ -40,8 +40,6 @@ Listing a chapter in the 12-volume map does **not** ratify a mechanic inside it.
 ## Run locally
 
 This is markdown. Clone, read, edit on a branch, open a PR.
-
-Once GitHub exists (private):
 
 ```bash
 git clone https://github.com/timothyjrainwater-lab/Living_Frontier.git

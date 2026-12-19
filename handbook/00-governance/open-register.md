@@ -4,9 +4,7 @@ Do not silently resolve these. Law 0.1 before inventing.
 
 ## Governance / repo
 
-- Create private GitHub `timothyjrainwater-lab/Living_Frontier` (empty) and push this tree. **Blocked here:** no GitHub create/push credential.
-- Grant Cursor’s GitHub App access to that private repo.
-- GitHub branch protection on `main`.
+- GitHub branch protection on `main` (require PR; no force-push).
 - Origin mirror job (optional).
 
 ## Spatial

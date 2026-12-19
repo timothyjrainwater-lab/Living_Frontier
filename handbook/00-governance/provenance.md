@@ -13,39 +13,27 @@ Origin `tim-rainwater/Living_Frontier` was **private** and **empty**:
 
 **Nothing was lost.** There was no handbook content to migrate. Chat and Drive were never canon.
 
-This tree is the first written handbook payload: governance, ratified Volume I slices, 32A, ODR-07 summary.
+The first written handbook payload is commit `f77fc9f772b97bd6de1142eddadd2fefd625d1dd` (tree `3369c4edb1c394b068176c7e64411de0353ca9ad`): governance, ratified Volume I slices, 32A, ODR-07 summary. **26 files.**
 
-## GitHub designation
+## GitHub is now the authority
 
-Operator selected **G**: private GitHub `timothyjrainwater-lab/Living_Frontier` is the **sole authoritative** repository.
+Operator selected **G**. Operator created empty private GitHub `timothyjrainwater-lab/Living_Frontier` (no README, no license). Cursor GitHub App: all repositories.
 
-**As of this commit, that GitHub repository does not exist** on account `timothyjrainwater-lab` (listed accessible repos did not include it; GitHub search `user:timothyjrainwater-lab Living` returned zero). This writing environment can read GitHub and can write Origin. It **cannot** create a GitHub repository (`gh` unauthenticated; GitHub tools are read-only).
+That same commit was pushed to GitHub `main` at 2026-12-19 12:52 Asia/Shanghai.
 
-Until the operator (or an agent with GitHub write) creates the **empty, private** GitHub repo and this tree is pushed there:
+| Check | Result |
+| --- | --- |
+| Visibility | **Private** |
+| Tip commit | `f77fc9f772b97bd6de1142eddadd2fefd625d1dd` (matches Origin) |
+| Tree | `3369c4edb1c394b068176c7e64411de0353ca9ad` (matches Origin) |
+| File count | 26 blobs |
+| Decision register | present |
+| Open register | present |
+| Public fork | none |
+| Branch protection on `main` | **not set yet** |
 
-- This Origin copy is a **migrate payload / working copy**, not a second canon.
-- After the push to GitHub succeeds, Origin is at most an optional mirror.
+Origin is an optional **mirror**. Do not author a second handbook there.
 
-## Operator steps to finish G
+## Remaining operator step
 
-1. On GitHub, signed in as `timothyjrainwater-lab`: **New repository** → name `Living_Frontier` → **Private** → **do not** add README, .gitignore, or license (empty repo).
-2. Grant the Cursor GitHub App access to that repository (otherwise Cursor cannot see a private repo).
-3. Push this tree (from any clone that has these commits):
-
-```bash
-git remote add github https://github.com/timothyjrainwater-lab/Living_Frontier.git
-git push -u github main
-```
-
-4. Settings → Branches: protect `main` (require a pull request; no force-push). Bootstrap already on `main` is the exception.
-5. Confirm visibility stays **Private**.
-6. Optional: keep Origin as a mirror of GitHub. Do not author on Origin independently.
-
-## Verification checklist (run after GitHub exists)
-
-- [ ] GitHub repo private
-- [ ] File list matches this tree
-- [ ] Decision register present
-- [ ] Open register present
-- [ ] No public fork / no public visibility
-- [ ] Branch protection on `main`
+Settings → Branches: protect `main` (require a pull request; no force-push). Bootstrap already on `main` is the exception.

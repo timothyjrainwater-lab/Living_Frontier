@@ -45,8 +45,8 @@ Clarifying already-ratified law is not a new question. Catalog fill after a law 
 3. Cite Law 0 notes where a fork was researched.
 4. Aegis (or a designated reviewer) audits for contradiction with the decision register.
 5. Operator is the only authority that ratifies foundational law.
-6. After GitHub branch protection is on: no direct pushes to `main` except the bootstrap.
-7. Until GitHub `timothyjrainwater-lab/Living_Frontier` exists, treat this tree as the **migrate payload**. Do not invent a second handbook on Origin.
+6. After GitHub branch protection is on: no direct pushes to `main` except bootstrap.
+7. GitHub is the handbook. Do not author independently on Origin.
 
 ## I.00 reminder
 
