@@ -3,11 +3,11 @@
 **Status:** Operator-ratified 2026-12-19.  
 **Doctrine:** One voice, one rule, one source of truth.
 
-A private GitHub repository gives both agents persistent, independent access without requiring the operator’s computer to remain online.
+GitHub `timothyjrainwater-lab/Living_Frontier` is the sole handbook. Both agents have persistent access without the operator’s computer remaining online.
 
 | Component | Responsibility |
 | --- | --- |
-| Private GitHub `timothyjrainwater-lab/Living_Frontier` | **Sole authoritative handbook** |
+| GitHub `timothyjrainwater-lab/Living_Frontier` | **Sole authoritative handbook** |
 | Cursor | Primary research and authorship environment |
 | Aegis | Independent review, reconciliation, and validation |
 | Origin | Optional synchronized **mirror**. Never a second handbook |
@@ -15,16 +15,16 @@ A private GitHub repository gives both agents persistent, independent access wit
 | Pull requests | Traceable proposed amendments |
 | Operator | Final authority over foundational decisions |
 
-## Branch policy (intended)
+## Branch policy
 
 - Protect `main`.
-- After the bootstrap commit, handbook changes land through **reviewable pull requests**.
+- Handbook changes land through **reviewable pull requests**.
 - Direct push to `main` is a bootstrap exception, not a habit.
 
 ## What is not canon
 
 Chat transcripts, Google Drive copies, desktop folders, and Origin working trees are **not** the handbook. They become canon only when saved here (on GitHub, once that remote exists) and accepted.
 
-## Privacy
+## Visibility
 
-Keep the GitHub repository **private** throughout. Do not make it public as a convenience for agents.
+Operator override 2026-12-19: the GitHub handbook is **public** so GitHub Free can protect `main`. Origin may remain private. This is not a license to publish game code or assets; there is no game code in this phase.

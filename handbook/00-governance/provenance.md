@@ -17,23 +17,17 @@ The first written handbook payload is commit `f77fc9f772b97bd6de1142eddadd2fefd6
 
 ## GitHub is now the authority
 
-Operator selected **G**. Operator created empty private GitHub `timothyjrainwater-lab/Living_Frontier` (no README, no license). Cursor GitHub App: all repositories.
+Operator selected **G**. Operator created empty GitHub `timothyjrainwater-lab/Living_Frontier` (no README, no license). Cursor GitHub App: all repositories.
 
-That same commit was pushed to GitHub `main` at 2026-12-19 12:52 Asia/Shanghai.
+Handbook payload `f77fc9f` was pushed to GitHub `main` at 2026-12-19 12:52 Asia/Shanghai. Origin was empty before that — nothing lost.
+
+Operator override 2026-12-19 13:18 Asia/Shanghai: make the GitHub handbook **public** so GitHub Free can protect `main`. Origin may stay private.
 
 | Check | Result |
 | --- | --- |
-| Visibility | **Private** |
-| Tip commit | `f77fc9f772b97bd6de1142eddadd2fefd625d1dd` (matches Origin) |
-| Tree | `3369c4edb1c394b068176c7e64411de0353ca9ad` (matches Origin) |
-| File count | 26 blobs |
+| Visibility | **Public** (operator override) |
 | Decision register | present |
 | Open register | present |
-| Public fork | none |
-| Branch protection on `main` | **not set yet** |
+| Branch protection on `main` | set with this change |
 
 Origin is an optional **mirror**. Do not author a second handbook there.
-
-## Remaining operator step
-
-Settings → Branches: protect `main` (require a pull request; no force-push). Bootstrap already on `main` is the exception.

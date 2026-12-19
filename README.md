@@ -1,12 +1,12 @@
 # Living Frontier — Foundational Handbook
 
-Private design ledger for **Living Frontier**: a persistent, procedurally generated world whose gameplay is supposed to emerge from shared physical, character, economic, and construction laws — not from a pile of disconnected minigames.
+Public design ledger for **Living Frontier**: a persistent, procedurally generated world whose gameplay is supposed to emerge from shared physical, character, economic, and construction laws — not from a pile of disconnected minigames.
 
 This repository is the **single authoritative handbook**. Chat is not canon. Drive copies are not canon. Desktop clones are working copies only.
 
 | Role | Responsibility |
 | --- | --- |
-| **Private GitHub `timothyjrainwater-lab/Living_Frontier`** | Sole authoritative handbook |
+| **GitHub `timothyjrainwater-lab/Living_Frontier`** | Sole authoritative handbook (public) |
 | Cursor | Primary research and authorship |
 | Aegis | Independent review, reconciliation, validation |
 | Origin | Optional mirror — never a second handbook |
@@ -20,12 +20,12 @@ This repository is the **single authoritative handbook**. Chat is not canon. Dri
 
 See [`handbook/00-governance/architecture-G.md`](handbook/00-governance/architecture-G.md).
 
-- **G:** Private GitHub `timothyjrainwater-lab/Living_Frontier` is designated the **sole** source of truth.
-- Keep that repository **private**.
-- Protect `main`. Land handbook changes through reviewable pull requests after bootstrap.
+- **G:** GitHub `timothyjrainwater-lab/Living_Frontier` is the **sole** source of truth.
+- Operator made it **public** so GitHub Free can protect `main`.
+- Protect `main`. Land handbook changes through reviewable pull requests.
 - Origin may **mirror**. Do not maintain two handbooks.
 
-**Bootstrap status:** GitHub holds commit `f77fc9f` (26 files, private). Origin was empty before that payload — nothing lost. Protect `main` next. See [`handbook/00-governance/provenance.md`](handbook/00-governance/provenance.md).
+**Bootstrap status:** GitHub holds the handbook. Origin was empty before the payload — nothing lost. See [`handbook/00-governance/provenance.md`](handbook/00-governance/provenance.md).
 
 ## How to read this ledger
 
