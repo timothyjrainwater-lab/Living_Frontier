@@ -21,13 +21,16 @@ Operator selected **G**. Operator created empty GitHub `timothyjrainwater-lab/Li
 
 Handbook payload `f77fc9f` was pushed to GitHub `main` at 2026-12-19 12:52 Asia/Shanghai. Origin was empty before that — nothing lost.
 
-Operator override 2026-12-19 13:18 Asia/Shanghai: make the GitHub handbook **public** so GitHub Free can protect `main`. Origin may stay private. The Cursor GitHub App’s administration permission is **read**, so visibility and protection must be flipped in the GitHub UI.
+Operator override 2026-12-19: GitHub handbook is **public** so Free-plan protection works. Origin may stay private.
+
+Verified 2026-12-19 13:22 Asia/Shanghai:
 
 | Check | Result |
 | --- | --- |
-| Visibility | still private until operator click |
-| Decision register | present |
-| Open register | present |
-| Branch protection on `main` | not set (App 403) |
+| Visibility | **public** |
+| Ruleset | `main` (id 29966631), enforcement **active** |
+| Require PR | yes (0 approvals) |
+| Force-push / deletion | blocked (`non_fast_forward`, `deletion`) |
+| `main.protected` | **true** |
 
 Origin is an optional **mirror**. Do not author a second handbook there.

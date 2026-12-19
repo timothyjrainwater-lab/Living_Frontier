@@ -21,8 +21,8 @@ This repository is the **single authoritative handbook**. Chat is not canon. Dri
 See [`handbook/00-governance/architecture-G.md`](handbook/00-governance/architecture-G.md).
 
 - **G:** GitHub `timothyjrainwater-lab/Living_Frontier` is the **sole** source of truth.
-- Operator authorized **public** visibility so GitHub Free can protect `main` (Settings → Danger Zone; this App cannot change it).
-- Protect `main`. Land handbook changes through reviewable pull requests.
+- GitHub handbook is **public**. Ruleset `main` is **active**: PRs required, 0 approvals, no force-push.
+- Land handbook changes through reviewable pull requests.
 - Origin may **mirror**. Do not maintain two handbooks.
 
 **Bootstrap status:** GitHub holds the handbook. Origin was empty before the payload — nothing lost. See [`handbook/00-governance/provenance.md`](handbook/00-governance/provenance.md).

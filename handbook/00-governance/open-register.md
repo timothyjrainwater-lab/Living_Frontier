@@ -4,7 +4,6 @@ Do not silently resolve these. Law 0.1 before inventing.
 
 ## Governance / repo
 
-- Operator: Settings → Danger Zone → Change visibility → Public. Then Settings → Branches → add classic rule for `main` (require PR; no force-push). App cannot do either (administration read-only).
 - Origin mirror job (optional).
 
 ## Spatial
