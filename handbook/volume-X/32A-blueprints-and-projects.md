@@ -1,50 +1,252 @@
 # 32A — Universal blueprints and construction projects
 
-**Status:** Qualification, layers, and D′ blockers ratified. **Adaptive A/B/C not ratified.** Commerce, engineer, terrain stamp OPEN.
+**Status:** Qualification, layers, D′, and **Adaptive B** ratified 2026-12-19 (Asia/Shanghai). Commerce, engineer profession, terrain stamp, exact module catalogs, and join rules remain OPEN.
 
-## Qualification (player-created)
+**Operator close:** combine Space Engineers **reproduction**, Factorio **modular construction**, and RimWorld **delegated labor**. Do **not** introduce autonomous architectural design (Adaptive C deferred). Embedded AI models are **not** required.
 
-Executable player blueprints originate only from an instance that was **constructed** (not a pointed-at ruin), **exists**, and **passes 01.08**.
+Listing this chapter does not ratify 01.08, 01.18, or any module BOM.
 
-Experiment → finish → validate → document → delegate.
+## What B is
+
+Two reproduction classes share one project/blocker model.
+
+| Class | What it copies | What it may not do |
+| --- | --- | --- |
+| **Discrete structures** (houses, halls, workshops, qualified furniture as a whole) | Exact instance: components, poses, supports, BOM, tasks, **site conditions** | Stretch, mirror-invent, or “fit to lot” by inventing members |
+| **Linear / repeatable infrastructure** (roads, bridges, tunnels, fences, defensive walls) | Tiling of **declared modules** from a library, using **permitted joins** only | Invent a new module type, a new join, or a one-off span that is not in the library |
+
+Both classes: the **placed whole** must pass **01.08** on the actual site. Qualification of a source instance is **not** portability.
+
+This is conventional procedural construction plus task management. It is **not** an architect.
+
+## What B is not
+
+- **Not Adaptive A** as the only tool: exact copy remains the law for discrete structures; infrastructure **may** change length by tiling declared modules.
+- **Not Adaptive C:** no NPC or planner invents a previously uncatalogued load path, member, or building type.
+- **Not** Factorio *parameters* as span. Factorio parameters are recipes, signals, and requester counts. They do not author a 30 m unique girder.
+- **Not** Cities: Skylines 2’s player road tool run by NPCs.
+- **Not** a voxel clone of the original hill (prep **tasks** / site **conditions** only, until terrain-capture is authored).
+- **Not** a license to finish without materials, workers, or a valid site.
+- **Not** a meeting requirement for the player’s own labor.
+
+## Law 0 — comparison (required; not canon)
+
+Research ≠ LF law. Operator selected the **combination**. No cited game already is this whole system.
+
+| Reference | Public behavior used | Limit (do not import) |
+| --- | --- | --- |
+| Space Engineers projectors | Ghost shows the grid copy; welding still spends components; invalid/unwelded projection is not a finished ship | SE is block-grid and player-centric. It does not run RimWorld labor or W&R road kits. Projector ≠ free structure |
+| Factorio ghosts / blueprint books / repeating belts and rails | Modular **repeat**; construction does not complete without items; ghosts are a plan, not a cheat-spawn | Logistics bots, tile grid, and combinator **parameters** are not LF law. Factorio does **not** pick “bridge kits” when a belt hits a river |
+| RimWorld designations / bills / work | Labor is delegated; colonists execute tasks with skills and materials; failure is stuck/blocked, not a timer-fill | Default RimWorld is work-tab priority, not LF’s **settlement meeting**. No RimWorld architect AI is adopted |
+| Workers & Resources: Soviet Republic | Authored infrastructure **types** placed and scaled by length/nodes from a catalog | Vehicle/planning UI and 20th-century logistics are not LF. Catalog ≠ inventing a new bridge type |
+
+**Rejected for this phase:** generating novel architecture (C); embedding a design model.
+
+**Agent bound (this write-up):** “planner selects a permitted combination” is **library lookup + fail-stop**, not engineering. If that lookup ever needs a new member, the project **stops**. That is the C firewall.
+
+## Independent bounds (do not rubber-stamp)
+
+1. **01.08 is still unwritten.** Blueprints *record* supports and dimensions. They do not replace structural law. A recorded support does not make a cliff valid.
+2. **Site requirements are conditions and tasks** (bearing, span class, flatten, cellar), not a captured terrain stamp, until that OPEN item is decided.
+3. **Preview is Lens.** It spends nothing and instantiates no 01.08 object. A **project record** (so NPCs can work) is not a physical structure. Whether a project **reserves volume** against other builds is OPEN.
+4. **Acquire ≠ seize.** NPC “get materials” means D′ **requests** plus lawful obtain/haul inside meeting budgets. Reserved stock stays reserved.
+5. **Knowledge is not a physics lock (I.00).** “Designs available to them” governs **which project they will run**, not whether logs can be stacked by hand. A missing manuscript does not make timber immovable.
+6. **Validate-after-build does not despawn.** Failed 01.08 after labor leaves the instance in the world (Meaningful Trace). It is not a qualification source. D′: suspend, reassess, no auto-retry.
+7. **Road alignment is not this close.** Q19 is stamina-cost, not a gold tick. How a road **chooses its path** remains OPEN. Module fill applies once an alignment and a gap exist.
+8. **Example module names are not a catalog.** Entrance / deck / support / railing / exit illustrate the **class**. Exact modules, sizes, materials, and joins are OPEN.
+9. **Furnishing layers:** the on/off table below is already law. What furniture is *in* a layer is authorship, not a new vote.
+10. **N copies = N projects.** Shortage completes **k < N** or partial instances, never a timer-fill.
+
+## 1. Blueprint creation
+
+The player **physically constructs** a structure, selects that **standing instance**, and saves a reusable blueprint.
+
+Executable **player** blueprints originate only from an instance that was **constructed** (not a pointed-at ruin), **exists**, and **passes 01.08**.
+
+Experiment → finish → validate → document → (optional) delegate.
 
 **Authored (shipped)** blueprints are qualified by handbook validation so Q16 history can build towns.
 
+A blueprint **records:**
+
+- Construction components.
+- Component positions and orientations (SI: metres, 01.01).
+- Required materials and quantities (BOM).
+- Structural supports **as designed**.
+- Overall dimensions **of that design** (not a stretch handle).
+- Necessary construction tasks (derived from the instance + selected layers).
+- Site **requirements** (conditions / prep tasks).
+
 Qualification **≠** portability. A narrow-river proof does not stamp a wide river.
 
-## Layers (player save)
+### Layers (player save)
 
 | Layer | Default | Content |
 | --- | --- | --- |
 | Structure | Always on | Units, supports, openings, materials, masses, load class |
-| Furniture | Off unless chosen | Extra BOM |
-| Workshop equipment | Off unless chosen | Stations/tools; extra skills |
+| Furniture | Off unless chosen | Extra BOM — **catalog OPEN** |
+| Workshop equipment | Off unless chosen | Stations/tools; extra skills — **catalog OPEN** |
 | Site preparation | Off unless chosen | **Tasks** (flatten, cellar) — **not** a voxel clone of the hill |
 
-## Blockers (D′)
+## 2. Blueprint placement
 
-Resume when the **condition** changes. Do **not** poll-fail (Factorio ghost-spin). Shortage emits a **supply request**, not authority to seize reserved stock.
+The player selects a blueprint, positions it, and receives a **translucent construction preview** (Lens).
+
+The preview **identifies** (does not spend, does not build):
+
+- Terrain requiring preparation.
+- Physical obstructions.
+- Insufficient structural support (as 01.08 can currently say; 01.08 incomplete → gap, not a fake pass).
+- Required materials.
+- Unsuitable placement conditions.
+
+**Preview consumes no materials and creates no physical structure.**
+
+Confirming placement creates a **project** (planning record + tasks). Ghost-spin is forbidden (D′).
+
+Player **self-labor** on that project does **not** require a settlement meeting.
+
+## 3. NPC construction (delegated labor)
+
+The player delegates the project in a **settlement meeting** (priorities, budget, assigned people/resources). NPCs then execute, in order, only the tasks the project and layers actually require:
+
+1. Prepare the site (if prep tasks exist **or** D′ demands prep because terrain is unprepared).
+2. Acquire and transport materials (**request** + haul, not seizure).
+3. Construct the required components (real labor, real mass, 01.03A stamina, Q08 nutrition as labor law).
+4. Mark the build complete as a candidate instance.
+5. **Validate** the finished result (01.08). Pass → standing structure; fail → instance remains, not qualified, reassess.
+
+Construction progresses only through actual labor and material expenditure. Space Engineers’ projector class: the plan names the work; it does not bypass the BOM.
+
+Delegated managers may organize supporting chains **inside** assigned resources, budgets, and priorities. They may not override them.
+
+## 4. Modular infrastructure (declared-module tiling)
+
+For **roads, bridges, tunnels, fences, and defensive walls**, reproduction is **not** “draw a unique structure.” It is assembly of **repeatable structural modules**.
+
+Each module is itself a qualified blueprint of the discrete class, plus **declared join faces** (schema OPEN).
+
+**Illustrative library (NOT the shipped catalog):**
+
+| Module | Function |
+| --- | --- |
+| Entrance section | Connects the work to terrain |
+| Deck / run section | Provides the traversable or barrier run |
+| Support section | Provides structural support |
+| Railing / cap section | Provides an edge or finish |
+| Exit section | Reconnects to terrain |
+
+When an infrastructure project meets a gap the current run cannot cross (example: a road alignment meets a river):
+
+1. Look up **available** modules of the required **function class** (bridge, culvert, ford, … — types OPEN).
+2. Instantiate a **permitted combination** that fits the measured gap **and** the join rules **and** 01.08 on the assembled whole.
+3. If **no** permitted combination fits: **stop**, **attempt a new site/alignment of the same project type** (“reroute”), or **await intervention**. Do **not** invent a member.
+
+The planner is assembling an established construction system (W&R length/catalog class). It is **not** designing a bridge from scratch.
+
+Player-qualified modules may enter the same libraries after the same qualification path as discrete blueprints, **once join faces are declared** (declaration format OPEN).
+
+## 5. Blueprint library
+
+The game **begins** with authored blueprints sufficient for procedural settlements and autonomous **economic** development (Q16). That seed set is a **handbook catalog** still to be written; this close only requires that it **exist** before history runs.
+
+The player expands the library by developing and qualifying personal designs (discrete copies and, when joins are declared, infrastructure modules).
+
+NPCs reproduce designs **available to them**, subject to skills, resources, meeting priorities, and the physical site. Unavailability is **permission / access**, not I.00 physics.
+
+## 6. Construction failure (D′)
+
+The blocker system governs **all** blueprint projects. Resume when the **condition** changes. Do **not** poll-fail (Factorio ghost-spin). Shortage emits a **supply request**, not authority to seize reserved stock.
 
 | Blocker | Response |
 | --- | --- |
 | Missing materials | Supply **request** |
 | Awaiting haul | Haul **request** |
 | Missing tools | Obtain or suspend |
-| Skill | Request a qualified worker |
+| Skill / missing workers | Request a qualified worker (labor **request**) |
 | Temporary obstruction | Resume when clear |
-| Unprepared terrain | Request prep if that layer exists |
-| Structural incompatibility | Suspend; **reassess**; no auto-retry |
+| Unprepared terrain | Request prep if that layer or D′ prep exists |
+| Structural incompatibility / no permitted module combination | Suspend; **reassess**; stop / reroute / wait; **no auto-retry** |
 | Funds | Suspend or request funds |
 | Competing priorities | **Follow the meeting** |
 
-Delegated managers may organize supporting chains **inside** assigned resources, budgets, and priorities. They may not override them.
+No endless placement-and-failure loops. No automated completion without resources.
 
-N copies = N projects. Shortage completes **k < N** or partial instances, never a timer-fill.
+## Scope table (operator)
 
-## Adaptive (OPEN)
+| Capability | Scope |
+| --- | --- |
+| Authored building templates | Include |
+| Player-created blueprints | Include (qualification path) |
+| NPC blueprint reproduction | Include (library + meeting + D′) |
+| Repeatable modular infrastructure | Include (declared modules + joins + 01.08) |
+| Site and structural validation | Include (01.08 customer; 01.08 text still due) |
+| Physical supply chains | Include (requests, not seizure) |
+| Autonomous architectural invention | **Defer** (C) |
+| Embedded AI models | **Not required** |
 
-Law 0 comparison is in conversation (SE exact copy; Factorio parameters are recipes/signals **not** span; CS2 is a **player** road tool; W&R authored types scale by length).
+## Twenty-point checklist (this close)
 
-Options: **A** exact only; **B** declared-module tiling + 01.08 on the new whole (recommended, not law); **C** autonomous engineering (not this phase).
+Applicable to the **blueprint/project** loop, not to every chair recipe.
 
-Do not write NPC 30 m bridges as if B were ratified.
+1. **What:** A qualified plan plus a site project that spends real labor and mass.
+2. **Why:** Reproduction and settlement building without an architect AI.
+3. **Origin:** Authored seed, or a completed valid player-built instance.
+4. **Who:** Player save/place/self-build; NPCs only on available designs under meeting assignment.
+5. **Prerequisites:** 01.08 pass on source; layers chosen; for infrastructure, join-legal module set.
+6. **Materials:** BOM on the blueprint; live spend on the project.
+7. **Skills:** Construction skills as later Volume III; missing skill = D′ labor request. Numbers OPEN.
+8. **Actions:** Save, place/preview, confirm project, self-labor, delegate, halt, reassess.
+9. **Duration:** Labor on `t` (01.03); no freeze-complete. Rates OPEN.
+10. **Outcomes:** 01.08 on the placed whole; D′ otherwise.
+11. **Success/fail:** Valid standing instance vs cannot-begin / fail / suspend. Preview is none of these.
+12. **Modifiers:** Site, weather (Ch 04 not written), skills, meeting, magic only if a later law changes capacity.
+13. **Produce/consume:** Consumes BOM + stamina; produces a structure or a failed/partial instance. Preview produces neither.
+14. **XP:** Use-based construction practice when Volume III exists. Not a blueprint-XP cheat. OPEN until Ch 09.
+15. **NPCs:** Same physics; meeting-gated **projects**; I.00 parity on the labor itself.
+16. **Depends on:** 01.00–01.03A, 01.08 (unwritten), 01.18 (unwritten), Q19, Q08, I.00, D′.
+17. **Accelerated time:** Labor continues on `t` at the chosen rate; freeze when the app is closed; no skip-to-complete without the work existing on `t`.
+18. **Boundaries:** Ruin save illegal; stretch illegal; no combination → stop/reroute/wait; overlapping reservation OPEN.
+19. **Retain:** Blueprint document; project state; blocker reason; finished instance as world objects. Not every failed preview (Q04).
+20. **Validate:** Tests below. 01.08 tests live in 01.08 when written.
+
+## Tests
+
+| # | Setup | Expect |
+| --- | --- | --- |
+| T1 | Point at a ruin, save | **Cannot begin.** No executable blueprint |
+| T2 | Save an incomplete frame | **Cannot begin** |
+| T3 | Place preview over valid ground | Zero material spend, zero mass, no 01.08 instance |
+| T4 | Confirm project, no wood in assigned stock | Supply **request**; no timer-complete |
+| T5 | Stretch a house blueprint to a wider lot | **Illegal.** Exact-copy class |
+| T6 | Gap larger than any permitted bridge combination | Stop / reroute / wait. **No** invented girder |
+| T7 | Two house projects, wood for one | At most one complete (or two partial). Never both full |
+| T8 | Player builds from their blueprint with no meeting | **Legal** |
+| T9 | NPC starts the same project with no meeting assignment | **Not** a delegated project |
+| T10 | Labor finishes; 01.08 fails | Instance **remains**; not a qualification source; reassess |
+| T11 | NPC lacks the manuscript; timber is in reach | May still stack logs by hand (I.00). Will **not** spawn that blueprint’s project |
+| T12 | Narrow-river qualified bridge stamped on a wide river | **Not portable.** Treat as new site; T6 if nothing fits |
+
+## Closure (this slice)
+
+| Audit | This close |
+| --- | --- |
+| Mechanical | Preview ≠ build. D′ named. C firewall stated. 01.08 still a dependency |
+| NPC parity | Same physics; meeting is permission to run a **project**, not a second physics |
+| Resource conservation | Preview spends 0. Build spends BOM. Fail does not delete mass |
+| Reference integrity | Factorio parameters not used as span. Authorship-order **B→C→A** is **not** this Adaptive B |
+| Validation coverage | T1–T12. Module BOMs and 01.08 numeric tests OPEN |
+| Material / recipe / economic | **Not** closed. Seed library and chair/road loops still due |
+
+## Still OPEN (do not fill here)
+
+- Exact module specifications (sizes, BOM, load class) for road, bridge, tunnel, fence, wall.
+- Join-face schema and permitted-combination tables.
+- Road **alignment** / path geometry.
+- Optional furnishing and workshop **catalogs** (layer switches are law).
+- Terrain-**capture** vs condition-only (prep tasks remain law; stamp is not).
+- Blueprint commerce / manuscripts (how “available” spreads).
+- Engineer profession / parameterized envelopes.
+- Placed-project **volume reservation**.
+- D′ retry **timers** (classes are law).
+- 01.08 structural rules; 01.18 transformation accounting.

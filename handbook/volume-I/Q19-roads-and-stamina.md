@@ -15,6 +15,6 @@ Roads are not a settlement gold tick. They change the **energy cost** of moving 
 | Stonecutting | Real profession |
 | Quarry ≠ paving | Paving is manufacture; stone must **arrive** |
 | Mandatory maintenance | **No** |
-| Player-built roads | Allowed (construction 32 / 32A) |
+| Player-built roads | Allowed. Linear infrastructure uses 32A Adaptive **B** (declared modules). Alignment OPEN |
 
 Exact stamina formulas, surface coefficients, animal inheritance, and food enhancement **values** remain OPEN (Law 0.1 before inventing numbers).

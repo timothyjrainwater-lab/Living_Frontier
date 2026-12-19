@@ -20,7 +20,7 @@ Ratified foundational law only. Chat is not a substitute for this file. Dates ar
 | Construction | Modular, material-grounded units with mass. Above-ground material-dependent support (Valheim/Enshrouded **class**). Geological cave-in OPEN. Dams/canals/ports not individually ratified. | Ratified |
 | 32A blueprints | Player-created executable blueprint only from a **completed, structurally valid, player-constructed** instance. Authored shipped blueprints pre-qualified for history. Selectable layers: structure (always); furniture / workshop gear / **prep tasks** (not voxel stamp) optional. Qualification ≠ portability. | Ratified |
 | 32A D′ | Named blockers. Resume on **condition change**, not tick-retry. Shortage = **request**, not seizure. Managers organize **within** meeting priorities. Structural fail: suspend, reassess, no auto-retry. | Ratified |
-| Adaptive | **OPEN** — A exact / B declared-module tiling / C autonomous engineering. Recommendation on record: **B** with declared bays. **Not ratified.** | OPEN |
+| Adaptive B | Discrete structures: **exact** copy of a qualified instance (SE projector class). Linear infrastructure (roads, bridges, tunnels, fences, walls): **declared-module tiling** + 01.08 on the assembled whole (Factorio modular / W&R catalog class). NPC labor: settlement **meeting** then D′ (RimWorld labor class). Planner = library lookup + fail-stop, not an architect. C (autonomous invention) **deferred**. Embedded AI **not required**. Exact modules, joins, alignment, terrain stamp OPEN. | Ratified 2026-12-19 |
 | Authorship | B→C→A: Volume I, then III–IV, then wooden chair, then roads. Index ≠ inventory. No game code. | Ratified |
 | Multiplayer | Out of scope. | Ratified (Q09) |
 
