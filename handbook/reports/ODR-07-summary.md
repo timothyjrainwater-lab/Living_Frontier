@@ -17,3 +17,5 @@ Emergent systems: a world in which bridges can be built, not a bridge DLC. I.00;
 - Specialized dams/canals/ports: not individually ratified.
 
 Reference matrix in R07 is Law 0 **targets**, not adopted rules.
+
+Subsequent reconciliation: [`ODR-08-summary.md`](ODR-08-summary.md).

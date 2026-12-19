@@ -28,3 +28,5 @@ Chat transcripts, Google Drive copies, desktop folders, and Origin working trees
 ## Visibility
 
 Operator override 2026-12-19: the GitHub handbook is **public** so GitHub Free can protect `main`. Origin may remain private. This is not a license to publish game code or assets; there is no game code in this phase.
+
+**Do not commit** credentials, 2FA recovery material, personal identity files, or unrelated continuity records to this public repository. Chat and Drive are evidence, not a second handbook.

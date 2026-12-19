@@ -6,6 +6,7 @@ Ratified foundational law only. Chat is not a substitute for this file. Dates ar
 | --- | --- | --- |
 | G | GitHub `timothyjrainwater-lab/Living_Frontier` is the sole authoritative handbook. Origin optional mirror. Local clones working copies. PRs for amendments. Operator final authority. Visibility: **public** (operator override 2026-12-19). `main` protected by active ruleset: require PR, 0 approvals, no force-push, no deletion. | Ratified 2026-12-19 |
 | Law 0 / 0.1 | Reference-first; research then operator decision. | Ratified |
+| Law 0.2 | Practical **feasibility first** (ODR-08). Prefer demonstrated, integrable approaches. Does not skip Law 0. Does not invent numbers. Hardware targets still OPEN. | Ratified 2026-12-19 |
 | Q21 | Foundational handbook via closed loops **before** implementation. No game code this phase. Chair first manufactured loop, roads second. 12 volumes = index, not v0.1 inventory. | Ratified |
 | Q20 | Specify behavior independently of The Table / other code. Reuse only after inspection. Architecture > preserving code. | Ratified |
 | Units C | Box: metre, kilogram, second; area m²; volume m³. Display may change; state may not. Player unit preference **not** ratified. Combat “rounds” as display do not create Ch 37 rounds. Precision/rounding OPEN. | Ratified |
@@ -26,6 +27,8 @@ Ratified foundational law only. Chat is not a substitute for this file. Dates ar
 | 01.18 | Physical economic continuity. Every good has origin, existence, destination. No timer-restock. Sale ≠ consumption. Lifecycle stages named. Supply/demand are **conditions**; functions OPEN. Tracking tiers: bulk batch vs unique documents/artifacts/buildings. Distant resolution may aggregate; **causes** may not vanish. | Ratified 2026-12-19 |
 | 09A A&E | Separate trained academic skill (SRD **vocabulary**, not 3.5 ranks). Understands structures, interprets plans, assesses requirements. Distinct from carpentry, masonry, stonecutting, and construction labor. Does **not** invent (C). Does **not** replace 01.08. Architect ≠ carpenter; both allowed. Numbers/profession OPEN. | Ratified 2026-12-19 |
 | Authorship | B→C→A: Volume I, then III–IV, then wooden chair, then roads. Index ≠ inventory. No game code. | Ratified |
+| 32A terrain work | Placement evaluates **real** terrain. Instant stamp-replace forbidden. Trees/rocks/grade/structures/foundation → authored work; recoverable yield is 01.18. Capture vs task-generation OPEN. | Ratified 2026-12-19 |
+| Q23 military | Organization **emerges from need**. Embodied commander; no god-mode RTS; no pop-gate army. Sketchbook method may scale to formations. Comms through the world (catalog OPEN). Warfare simulator, sieges, faction-initiated war OPEN. | Direction 2026-12-19 |
 | Multiplayer | Out of scope. | Ratified (Q09) |
 
 See volume files for tests and bounds. See [`open-register.md`](open-register.md) for the rest.

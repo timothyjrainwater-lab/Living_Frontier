@@ -1,7 +1,8 @@
 # Law 0 — Reference-first doctrine
 
 **Status:** Operator-ratified project law (2026-12-19). Above Volumes I–XII.  
-**Report 07 §13** is subsumed. Reference matrices are **indexes**, not closed canons.
+**Report 07 §13** is subsumed. Reference matrices are **indexes**, not closed canons.  
+Companion: [Law 0.1](law-0.1-research-decision-protocol.md), [Law 0.2](law-0.2-practical-feasibility.md).
 
 ## The law
 
