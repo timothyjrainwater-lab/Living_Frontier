@@ -4,7 +4,7 @@ Ratified foundational law only. Chat is not a substitute for this file. Dates ar
 
 | ID | Decision | Status |
 | --- | --- | --- |
-| G | GitHub `timothyjrainwater-lab/Living_Frontier` is the sole authoritative handbook. Origin optional mirror. Local clones working copies. PRs for amendments. Operator final authority. Visibility: **public** (operator override 2026-12-19 so Free-plan branch protection works). | Ratified 2026-12-19 |
+| G | GitHub `timothyjrainwater-lab/Living_Frontier` is the sole authoritative handbook. Origin optional mirror. Local clones working copies. PRs for amendments. Operator final authority. Visibility: operator authorized **public** (2026-12-19) so Free-plan branch protection works; App cannot flip the switch. | Ratified 2026-12-19 |
 | Law 0 / 0.1 | Reference-first; research then operator decision. | Ratified |
 | Q21 | Foundational handbook via closed loops **before** implementation. No game code this phase. Chair first manufactured loop, roads second. 12 volumes = index, not v0.1 inventory. | Ratified |
 | Q20 | Specify behavior independently of The Table / other code. Reuse only after inspection. Architecture > preserving code. | Ratified |

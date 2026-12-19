@@ -1,12 +1,12 @@
 # Living Frontier — Foundational Handbook
 
-Public design ledger for **Living Frontier**: a persistent, procedurally generated world whose gameplay is supposed to emerge from shared physical, character, economic, and construction laws — not from a pile of disconnected minigames.
+Design ledger for **Living Frontier**: a persistent, procedurally generated world whose gameplay is supposed to emerge from shared physical, character, economic, and construction laws — not from a pile of disconnected minigames.
 
 This repository is the **single authoritative handbook**. Chat is not canon. Drive copies are not canon. Desktop clones are working copies only.
 
 | Role | Responsibility |
 | --- | --- |
-| **GitHub `timothyjrainwater-lab/Living_Frontier`** | Sole authoritative handbook (public) |
+| **GitHub `timothyjrainwater-lab/Living_Frontier`** | Sole authoritative handbook |
 | Cursor | Primary research and authorship |
 | Aegis | Independent review, reconciliation, validation |
 | Origin | Optional mirror — never a second handbook |
@@ -21,7 +21,7 @@ This repository is the **single authoritative handbook**. Chat is not canon. Dri
 See [`handbook/00-governance/architecture-G.md`](handbook/00-governance/architecture-G.md).
 
 - **G:** GitHub `timothyjrainwater-lab/Living_Frontier` is the **sole** source of truth.
-- Operator made it **public** so GitHub Free can protect `main`.
+- Operator authorized **public** visibility so GitHub Free can protect `main` (Settings → Danger Zone; this App cannot change it).
 - Protect `main`. Land handbook changes through reviewable pull requests.
 - Origin may **mirror**. Do not maintain two handbooks.
 

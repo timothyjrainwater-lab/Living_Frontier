@@ -27,4 +27,4 @@ Chat transcripts, Google Drive copies, desktop folders, and Origin working trees
 
 ## Visibility
 
-Operator override 2026-12-19: the GitHub handbook is **public** so GitHub Free can protect `main`. Origin may remain private. This is not a license to publish game code or assets; there is no game code in this phase.
+Operator override 2026-12-19: make the GitHub handbook **public** so GitHub Free can protect `main`. Origin may remain private. The Cursor GitHub App cannot change visibility (administration is read-only); the operator flips it in repo Settings. This is not a license to publish game code or assets; there is no game code in this phase.
