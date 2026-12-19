@@ -1,6 +1,6 @@
 # 32A — Universal blueprints and construction projects
 
-**Status:** Qualification, layers, D′, Adaptive **B**, **commerce**, **circulation**, and Knowledge (**A&E**) split ratified 2026-12-19 (Asia/Shanghai). Copying costs, document formats, pricing, exact provenance windows, A&E **numbers**, engineer **profession**, terrain stamp, module catalogs, and join rules remain OPEN.
+**Status:** Qualification, layers, D′, Adaptive **B**, **commerce**, **circulation**, A&E split, and **real-terrain preparation work** ratified 2026-12-19 (Asia/Shanghai). Copying costs, document formats, pricing, exact provenance windows, A&E **numbers**, engineer **profession**, terrain-**capture vs task generation**, module catalogs, and join rules remain OPEN.
 
 **Operator close:** combine Space Engineers **reproduction**, Factorio **modular construction**, and RimWorld **delegated labor**. Do **not** introduce autonomous architectural design (Adaptive C deferred). Embedded AI models are **not** required.
 
@@ -47,7 +47,7 @@ Research ≠ LF law. Operator selected the **combination**. No cited game alread
 ## Independent bounds (do not rubber-stamp)
 
 1. **01.08 is still unwritten.** Blueprints *record* supports and dimensions. They do not replace structural law. A recorded support does not make a cliff valid.
-2. **Site requirements are conditions and tasks** (bearing, span class, flatten, cellar), not a captured terrain stamp, until that OPEN item is decided.
+2. **Site evaluation is mandatory.** Instant terrain **stamp-replace** is forbidden. Recording excavation **geometry** vs generating **tasks** from conditions remains OPEN (ODR-08). Recoverable yield is 01.18.
 3. **Preview is Lens.** It spends nothing and instantiates no 01.08 object. A **project record** (so NPCs can work) is not a physical structure. Whether a project **reserves volume** against other builds is OPEN.
 4. **Acquire ≠ seize.** NPC “get materials” means D′ **requests** plus lawful obtain/haul inside meeting budgets. Reserved stock stays reserved.
 5. **Knowledge is not a physics lock (I.00).** “Designs available to them” governs **which project they will run**, not whether logs can be stacked by hand. A missing manuscript does not make timber immovable.
@@ -88,7 +88,7 @@ Qualification **≠** portability. A narrow-river proof does not stamp a wide ri
 | Structure | Always on | Units, supports, openings, materials, masses, load class |
 | Furniture | Off unless chosen | Extra BOM — **catalog OPEN** |
 | Workshop equipment | Off unless chosen | Stations/tools; extra skills — **catalog OPEN** |
-| Site preparation | Off unless chosen | **Tasks** (flatten, cellar) — **not** a voxel clone of the hill |
+| Site preparation | Off unless chosen | Saved **tasks** (flatten, cellar). Whether those are recorded on the document or **derived from the lot** is OPEN. **Not** a voxel clone. Real-site work still happens (below) |
 
 ## 2. Blueprint placement
 
@@ -107,6 +107,22 @@ The preview **identifies** (does not spend, does not build):
 Confirming placement creates a **project** (planning record + tasks). Ghost-spin is forbidden (D′).
 
 Player **self-labor** on that project does **not** require a settlement meeting.
+
+### Real terrain (ODR-08)
+
+A blueprint **cannot** replace physical obstructions. Placement evaluates the **actual** lot.
+
+| Environmental condition | Required response |
+| --- | --- |
+| Trees in the footprint | Forestry and removal |
+| Rocks and stone | Extraction or relocation |
+| Uneven ground | Excavation, filling, or leveling |
+| Existing structures | Resolve the physical obstruction |
+| Inadequate foundation | Prepare **or reject** the site |
+
+Preparation **generates recoverable materials** where appropriate. Those materials enter **01.18**. Terrain work consumes tools, time, stamina, and labor.
+
+Full terrain **duplication is not** an instantaneous operation. Exact capture representation remains OPEN.
 
 ## 3. NPC construction (delegated labor)
 
@@ -286,6 +302,8 @@ Applicable to the **blueprint/project** loop, not to every chair recipe.
 | T15 | Merchant still on the road with the document | Destination cannot build from it until it **arrives** |
 | T16 | Town has demand and a legal site, holds the document | May start a 32A project. May **not** invent a better plan |
 | T17 | NPC holds document, no A&E, plan not yet interpreted | D′ **A&E** request. No invented assessment. Labor may proceed only on tasks already broken down |
+| T18 | Trees in the footprint; confirm project | Forestry/removal **work**. No instant empty pad. Yield (if any) is inventory |
+| T19 | Instant “stamp” that deletes a hill | **Forbidden** |
 
 ## Closure (this slice)
 
@@ -295,7 +313,7 @@ Applicable to the **blueprint/project** loop, not to every chair recipe.
 | NPC parity | Same physics; meeting is permission to run a **project**, not a second physics |
 | Resource conservation | Preview spends 0. Build spends BOM. Fail does not delete mass. Documents obey 01.18 |
 | Reference integrity | Factorio parameters not used as span. Authorship-order **B→C→A** is **not** this Adaptive B |
-| Validation coverage | T1–T16. Module BOMs and 01.08 numeric tests OPEN |
+| Validation coverage | T1–T19. Module BOMs and 01.08 numeric tests OPEN |
 | Material / recipe / economic | Continuity law in 01.18. Seed library, prices, copy process still due |
 
 ## Still OPEN (do not fill here)
@@ -304,7 +322,7 @@ Applicable to the **blueprint/project** loop, not to every chair recipe.
 - Join-face schema and permitted-combination tables.
 - Road **alignment** / path geometry.
 - Optional furnishing and workshop **catalogs** (layer switches are law).
-- Terrain-**capture** vs condition-only (prep tasks remain law; stamp is not).
+- Terrain-**capture vs task generation** (evaluation and authored work are law; instant duplication is not).
 - Copying **process, costs, formats**; prices.
 - Exact provenance **retention windows** (recommended fields are direction).
 - A&E **numbers**; copy process vs scribe.

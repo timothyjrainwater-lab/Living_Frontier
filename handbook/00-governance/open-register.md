@@ -31,7 +31,7 @@ Adaptive **B** is law. Do not silently fill:
 - Join-face schema and permitted-combination tables.
 - Road **alignment** / path geometry (Q19 is stamina-cost, not a router).
 - Furnishing / workshop **catalogs** (layer on/off is law).
-- Terrain **stamp** / capture (prep **tasks** are law; voxel clone of the lot is not).
+- Terrain-**capture representation** vs generating prep **tasks** from site conditions (ODR-08: evaluation and authored work are law; instant duplication is not).
 - Blueprint **copy** process, costs, formats; prices.
 - Provenance **retention windows** (recommended fields are direction).
 - A&E **ranks**, XP, INT vs use-based; whether **copying** a document is A&E or a scribe.
@@ -48,12 +48,22 @@ Adaptive **B** is law. Do not silently fill:
 - Batch / grouping schema; distant-aggregation method.
 - Fire, decay, and other transformation tables.
 
-## Interview still ahead (Q23+)
+## Q23 leftovers (organization is law; this is not)
 
-War, political office, dungeon depth, cleared spawn sources, hardware targets, commercial vs personal purpose, fiction/setting, software build order, delegated business decline, first-person combat.
+- Factions initiating full warfare without the player.
+- Recruitment, promotion, rank-dependent command limits.
+- Military economy and provisioning.
+- Large-scale combat, siege, occupation, territorial transition.
+- Communication catalog, ranges, delays.
+- Formation training and playbook duration.
+- Battlefield fidelity; distant-engagement resolution.
+
+## Interview still ahead (after Q23)
+
+Political office, dungeon depth, cleared spawn sources, hardware targets, commercial vs personal purpose, fiction/setting, software build order, delegated business decline, first-person combat.
 
 Specialized waterworks (dams, canals, irrigation, ports): capability ≠ each category ratified.
 
 ## Report 07 research list (still OPEN)
 
-Engine, construction-unit dimensions, material strength tables, yields, recipes, swim math, road surface coefficients, animal inheritance, food enhancement values, environmental infrastructure damage, crime/detection, simulation fidelity budgets.
+Engine, construction-unit dimensions, material strength tables, yields, recipes, swim math, road surface coefficients, animal inheritance, food enhancement values, environmental infrastructure damage, crime/detection, simulation fidelity budgets, **simulation compression method** (causes must remain).

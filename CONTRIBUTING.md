@@ -30,6 +30,12 @@ Each decision write-up must include: precedents, how they function, advantages/l
 
 Clarifying already-ratified law is not a new question. Catalog fill after a law exists is authorship, not a vote.
 
+## Law 0.2 — Practical feasibility first
+
+Prefer approaches **demonstrated in games**, adaptable without a research thesis, consistent with ratified LF law. Originality is **integration**. Law 0.2 does not skip Law 0 and does not authorize invented numbers. See [`handbook/00-governance/law-0.2-practical-feasibility.md`](handbook/00-governance/law-0.2-practical-feasibility.md).
+
+**Public repo:** no secrets, recovery codes, or personal continuity dumps.
+
 ## Authorship vs implementation
 
 - Agents may research, propose, author, reconcile, and audit.
