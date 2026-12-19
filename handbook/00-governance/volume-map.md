@@ -85,7 +85,7 @@ Everything else depends on these definitions.
 
 | Ch | Title |
 | --- | --- |
-| 32 | Construction and architecture |
+| 32 | Construction and architecture (32A Adaptive **B** is law; module catalogs OPEN) |
 | 33 | Every building type |
 | 34 | Transportation infrastructure |
 | 35 | Political and social organization |

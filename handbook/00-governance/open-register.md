@@ -25,10 +25,16 @@ Do not silently resolve these. Law 0.1 before inventing.
 
 ## Blueprints (before Q23)
 
-- **Adaptive A / B / C** (operator has a B recommendation; not selected in this ledger).
-- Blueprint commerce / manuscripts.
+Adaptive **B** is law. Do not silently fill:
+
+- Exact module catalogs (road, bridge, tunnel, fence, wall): sizes, BOM, load class.
+- Join-face schema and permitted-combination tables.
+- Road **alignment** / path geometry (Q19 is stamina-cost, not a router).
+- Furnishing / workshop **catalogs** (layer on/off is law).
+- Terrain **stamp** / capture (prep **tasks** are law; voxel clone of the lot is not).
+- Blueprint commerce / manuscripts (how “available” spreads).
 - Engineer profession / parameterized envelopes.
-- Terrain **stamp** (prep **tasks** are law; voxel clone of the lot is not).
+- Placed-project **volume reservation**.
 - Exact retry cooldowns (D′ classes are law; timers OPEN).
 
 ## Interview still ahead (Q23+)

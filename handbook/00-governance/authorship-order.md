@@ -21,4 +21,4 @@
 
 ## Adaptive blueprints
 
-A / B / C remain **OPEN**. Recommendation on record: **B** (declared-module tiling). Do not write as if selected.
+**B ratified** 2026-12-19 (declared-module tiling for linear infrastructure; exact copy for discrete structures; C deferred). This is **not** authorship-order step “B.” See [32A](../volume-X/32A-blueprints-and-projects.md). Exact modules, joins, and terrain-capture remain OPEN.
