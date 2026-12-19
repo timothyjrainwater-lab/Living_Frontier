@@ -4,7 +4,7 @@ Do not silently resolve these. Law 0.1 before inventing.
 
 ## Governance / repo
 
-- GitHub branch protection on `main` (require PR; no force-push).
+- GitHub **cannot** protect `main` on this private repo under GitHub Free. Rulesets/protection API: 403 — Pro, Team, or Enterprise required (or a public repo, which is **rejected**). Until Pro: PR-by-convention only.
 - Origin mirror job (optional).
 
 ## Spatial
