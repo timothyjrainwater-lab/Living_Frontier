@@ -1,10 +1,10 @@
 # 32A — Universal blueprints and construction projects
 
-**Status:** Qualification, layers, D′, Adaptive **B**, **commerce**, and **circulation** ratified 2026-12-19 (Asia/Shanghai). Copying costs, document formats, pricing, exact provenance windows, engineer **skill**, terrain stamp, module catalogs, and join rules remain OPEN.
+**Status:** Qualification, layers, D′, Adaptive **B**, **commerce**, **circulation**, and Knowledge (**A&E**) split ratified 2026-12-19 (Asia/Shanghai). Copying costs, document formats, pricing, exact provenance windows, A&E **numbers**, engineer **profession**, terrain stamp, module catalogs, and join rules remain OPEN.
 
 **Operator close:** combine Space Engineers **reproduction**, Factorio **modular construction**, and RimWorld **delegated labor**. Do **not** introduce autonomous architectural design (Adaptive C deferred). Embedded AI models are **not** required.
 
-Listing this chapter does not ratify 01.08, module BOMs, or Knowledge (Architecture and Engineering). **01.18** continuity is law; this file is a customer.
+Listing this chapter does not ratify 01.08 or module BOMs. **01.18** continuity and **09A** A&E split are law; this file is a customer of both.
 
 ## What B is
 
@@ -165,7 +165,7 @@ The blocker system governs **all** blueprint projects. Resume when the **conditi
 | Missing materials | Supply **request** |
 | Awaiting haul | Haul **request** |
 | Missing tools | Obtain or suspend |
-| Skill / missing workers | Request a qualified worker (labor **request**) |
+| Skill / missing workers | Request a qualified worker. Plan **interpretation / assessment** → A&E (09A). Wood assembly → carpentry. Stone structure → masonry. Stone components → stonecutting. Haul/place → labor |
 | Temporary obstruction | Resume when clear |
 | Unprepared terrain | Request prep if that layer or D′ prep exists |
 | Structural incompatibility / no permitted module combination | Suspend; **reassess**; stop / reroute / wait; **no auto-retry** |
@@ -250,7 +250,7 @@ Applicable to the **blueprint/project** loop, not to every chair recipe.
 4. **Who:** Player save/place/self-build/trade; NPCs who **hold a document** (or authored seed) under meeting assignment.
 5. **Prerequisites:** 01.08 pass on source; layers chosen; for infrastructure, join-legal module set; for NPC copy-build, a document **here**.
 6. **Materials:** BOM on the blueprint; live spend on the project. Document copy spend OPEN.
-7. **Skills:** Construction skills as later Volume III; A&E skill **OPEN**. Missing skill = D′ labor request.
+7. **Skills:** A&E interprets/assesses (09A). Crafts execute. Labor hauls/places. Missing skill = D′ request. Numbers OPEN.
 8. **Actions:** Save, place/preview, confirm project, self-labor, delegate, halt, reassess, **trade/haul document**, copy when authored.
 9. **Duration:** Labor on `t` (01.03); no freeze-complete. Rates OPEN.
 10. **Outcomes:** 01.08 on the placed whole; D′ otherwise.
@@ -285,6 +285,7 @@ Applicable to the **blueprint/project** loop, not to every chair recipe.
 | T14 | Shop timer; no copy process, no shipment | **No** new blueprint documents (01.18 E1) |
 | T15 | Merchant still on the road with the document | Destination cannot build from it until it **arrives** |
 | T16 | Town has demand and a legal site, holds the document | May start a 32A project. May **not** invent a better plan |
+| T17 | NPC holds document, no A&E, plan not yet interpreted | D′ **A&E** request. No invented assessment. Labor may proceed only on tasks already broken down |
 
 ## Closure (this slice)
 
@@ -306,7 +307,7 @@ Applicable to the **blueprint/project** loop, not to every chair recipe.
 - Terrain-**capture** vs condition-only (prep tasks remain law; stamp is not).
 - Copying **process, costs, formats**; prices.
 - Exact provenance **retention windows** (recommended fields are direction).
-- Knowledge (Architecture and Engineering) vs crafts-only — [report](../reports/architecture-engineering-skill.md).
+- A&E **numbers**; copy process vs scribe.
 - Engineer **profession** / parameterized envelopes.
 - Placed-project **volume reservation**.
 - D′ retry **timers** (classes are law).

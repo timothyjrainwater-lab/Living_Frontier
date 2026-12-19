@@ -27,7 +27,7 @@ Everything else depends on these definitions.
 | 06 | Races and biological characteristics |
 | 07 | Character generation |
 | 08 | Attributes |
-| 09 | Skills and competencies |
+| 09 | Skills and competencies (09A A&E split is law; ranks OPEN) |
 | 10 | Character levels, classes and feats |
 
 ## Volume IV — Health, mortality and lineage
