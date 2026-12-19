@@ -77,7 +77,7 @@ Everything else depends on these definitions.
 
 | Ch | Title |
 | --- | --- |
-| 29 | Economics |
+| 29 | Economics (customer of 01.18; not a second conservation law) |
 | 30 | Businesses and labor |
 | 31 | Education and institutions |
 

@@ -32,10 +32,19 @@ Adaptive **B** is law. Do not silently fill:
 - Road **alignment** / path geometry (Q19 is stamina-cost, not a router).
 - Furnishing / workshop **catalogs** (layer on/off is law).
 - Terrain **stamp** / capture (prep **tasks** are law; voxel clone of the lot is not).
-- Blueprint commerce / manuscripts (how “available” spreads).
-- Engineer profession / parameterized envelopes.
+- Blueprint **copy** process, costs, formats; prices.
+- Provenance **retention windows** (recommended fields are direction).
+- **Knowledge (Architecture and Engineering)** vs crafts-only — [Law 0 report](../reports/architecture-engineering-skill.md). Recommendation **A**, not ratified.
+- Engineer **profession** / parameterized envelopes.
 - Placed-project **volume reservation**.
 - Exact retry cooldowns (D′ classes are law; timers OPEN).
+
+## Economy (01.18 leftovers)
+
+- Pricing, wages, tax, currency, credit.
+- Production rates, yield tables, demand **functions**.
+- Batch / grouping schema; distant-aggregation method.
+- Fire, decay, and other transformation tables.
 
 ## Interview still ahead (Q23+)
 
