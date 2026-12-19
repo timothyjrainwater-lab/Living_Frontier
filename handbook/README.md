@@ -13,5 +13,6 @@ Start at [00-governance/decision-register.md](00-governance/decision-register.md
 | [volume-I/](volume-I/) | Universal mechanical laws (in progress) |
 | [volume-I/01.18-physical-economic-continuity.md](volume-I/01.18-physical-economic-continuity.md) | Goods: origin, existence, destination |
 | [volume-X/32A-blueprints-and-projects.md](volume-X/32A-blueprints-and-projects.md) | Blueprints (B + commerce; catalogs OPEN) |
-| [reports/architecture-engineering-skill.md](reports/architecture-engineering-skill.md) | A&E skill — OPEN, recommend A |
+| [volume-III/09A-architecture-and-engineering.md](volume-III/09A-architecture-and-engineering.md) | A&E knowledge skill (split A) |
+| [reports/architecture-engineering-skill.md](reports/architecture-engineering-skill.md) | A&E Law 0 packet (A selected) |
 | [reports/ODR-07-summary.md](reports/ODR-07-summary.md) | Report 07 bindings |

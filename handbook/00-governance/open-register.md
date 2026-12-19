@@ -34,8 +34,10 @@ Adaptive **B** is law. Do not silently fill:
 - Terrain **stamp** / capture (prep **tasks** are law; voxel clone of the lot is not).
 - Blueprint **copy** process, costs, formats; prices.
 - Provenance **retention windows** (recommended fields are direction).
-- **Knowledge (Architecture and Engineering)** vs crafts-only — [Law 0 report](../reports/architecture-engineering-skill.md). Recommendation **A**, not ratified.
+- A&E **ranks**, XP, INT vs use-based; whether **copying** a document is A&E or a scribe.
+- Full carpentry / masonry / stonecutting Ch 09 specs (the **split** is law).
 - Engineer **profession** / parameterized envelopes.
+- Ch 31 institutions (A&E is a subject, not a school system).
 - Placed-project **volume reservation**.
 - Exact retry cooldowns (D′ classes are law; timers OPEN).
 

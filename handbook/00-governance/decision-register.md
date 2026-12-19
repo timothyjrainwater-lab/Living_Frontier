@@ -24,6 +24,7 @@ Ratified foundational law only. Chat is not a substitute for this file. Dates ar
 | 32A commerce | Qualified blueprints are **tradable goods**. No IP/licensing. Physical **document** vs **design** identity. Sale moves that copy. Copy costs, formats, prices OPEN. | Ratified 2026-12-19 |
 | 32A circulation | Player designs circulate via haul, trade, demand, and construction. NPCs reproduce when a document is **here** and an authored need + 01.08 + D′ pass. Compact provenance **direction**; retention windows OPEN. | Ratified 2026-12-19 |
 | 01.18 | Physical economic continuity. Every good has origin, existence, destination. No timer-restock. Sale ≠ consumption. Lifecycle stages named. Supply/demand are **conditions**; functions OPEN. Tracking tiers: bulk batch vs unique documents/artifacts/buildings. Distant resolution may aggregate; **causes** may not vanish. | Ratified 2026-12-19 |
+| 09A A&E | Separate trained academic skill (SRD **vocabulary**, not 3.5 ranks). Understands structures, interprets plans, assesses requirements. Distinct from carpentry, masonry, stonecutting, and construction labor. Does **not** invent (C). Does **not** replace 01.08. Architect ≠ carpenter; both allowed. Numbers/profession OPEN. | Ratified 2026-12-19 |
 | Authorship | B→C→A: Volume I, then III–IV, then wooden chair, then roads. Index ≠ inventory. No game code. | Ratified |
 | Multiplayer | Out of scope. | Ratified (Q09) |
 

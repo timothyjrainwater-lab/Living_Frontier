@@ -22,3 +22,5 @@
 ## Adaptive blueprints
 
 **B ratified** 2026-12-19 (declared-module tiling for linear infrastructure; exact copy for discrete structures; C deferred). This is **not** authorship-order step “B.” See [32A](../volume-X/32A-blueprints-and-projects.md). Exact modules, joins, and terrain-capture remain OPEN.
+
+**09A** (A&E knowledge skill) is a Volume III **slice** recorded because 32A needed the plan/labor split. It does not complete Volumes III–IV.
