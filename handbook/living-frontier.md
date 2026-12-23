@@ -1,7 +1,7 @@
 # Living Frontier
 ## The game we mean to make
 
-**Editorial draft 1 · 23 December 2026 · Writing, research and paper validation only**
+**Editorial draft 2 · 23 December 2026 · Writing, research and paper validation only**
 
 A single-player fantasy role-playing game about living several lives in the same changing place. You can spend years becoming good at something, teach someone else to do it, walk away, and come back to discover what they made of the opportunity.
 
@@ -23,7 +23,9 @@ Each label applies to its passage until the next qualification. Merging a narrat
 
 ## 1. The experience
 
-*Illustrative play through one family. The events are possible outcomes, with no prescribed opening, quest or guaranteed ending.*
+**Interview · 23 December, settlement opening.** The intended opening is survival-first, inspired by Valheim: the player begins with almost nothing, establishes food and shelter, builds a first house and initially performs the work personally. A settlement develops as the player chooses to accommodate more people. The exact starting inventory, location and tutorial are open. The world may already contain other people and settlements; the opening does not require an empty planet.
+
+*Illustrative later play through one family. The events are possible outcomes, with no prescribed quest or guaranteed ending.*
 
 You recognize the workshop by the stupid little bend in the wall. Years ago you built around an awkward corner of your yard. You had to turn sideways to get a long beam through the back door. You fixed the door before you drew up the plans. You kept the bend.
 
@@ -73,11 +75,21 @@ Air is separate. A mason standing chest-deep with an open airway can work while 
 
 ### Becoming competent
 
-**Interview · Q01.** Begin at level one. Experience can come from study, practice, production and adventure. A scholar earns experience in a library. That history should open different advancement choices from a month at the forge. The player retains some freedom to develop an attribute indirectly so an early career need not permanently close a later one. The example point allocations illustrate different ceilings. They do not fix an award schedule.
+**Interview · Q01.** The original level-one starting direction applies to the initial player; the later immigration decision below explicitly permits higher-level incoming inhabitants. Experience can come from study, practice, production and adventure. A scholar earns experience in a library. That history should open different advancement choices from a month at the forge. The player retains some freedom to develop an attribute indirectly so an early career need not permanently close a later one. The example point allocations illustrate different ceilings. They do not fix an award schedule.
 
 Skills require actual use. Some can be discovered through untrained activity. Others require a teacher or institution before practice is meaningful. Rehearsal earns experience even outside a crisis. The exact boundary between automatic improvement and eligibility to allocate advancement at level-up still needs reconciliation. Class levels remain part of the vision. Attack progression, saves, caster level, feats, multiclass prerequisites and the role of dice need explicit rules. The 3.5 SRD supplies vocabulary and precedents. Its tables do not fill blanks automatically.
 
 **Pending · 09A.** Knowledge of Architecture and Engineering is a trained academic skill. Someone who can assess a span may lack the craft to cut its joints. One person can learn both. Assessment can fail, and the actual structure obeys 01.08 regardless of the assessor's opinion. A separate profession, copying expertise and rank calculations remain open.
+
+### New people, new possibilities
+
+**Interview · 23 December, population and recruitment.** The founder controls whether and when to expand. Constructing a bed with an adequate food source is the intended trigger for a new arrival, not instantaneous creation. A small rowboat physically delivers the newcomer at a waterside settlement. Inland arrival, travel delay, food eligibility, bed reservation and whether an additional explicit authorization is required remain open. The boat is an arrival representation; its origin, ownership and material accounting must be reconciled with world continuity. Do not assume every spare bed or replacement bed automatically creates another person without checking eligibility.
+
+The founder can appoint a second-in-command and delegate infrastructure development and population expansion. This transfers authority to arrange work within the assigned responsibility, not exemption from material, labor, time or structural requirements. No targeted specialist ordering: each arrival is random and comes fully pre-built, including established attributes, class progression, skills and feats as applicable. The player cannot select or redistribute their prior advancement. The player must adapt staffing and future training to the people received. As the operator put it, “here's some more puzzle pieces. Figure out where it fits”.
+
+Settlement population determines the range of possible incoming levels. Level one remains predominant, with decreasing probability toward the upper level. Operator examples, not approved balance thresholds: population zero to one hundred permits levels one to three, with level three at five percent; population two hundred permits levels one to five, with level five at five percent; population five thousand permits levels up to seven. Exact brackets, distribution, cap and sampling rules remain open. These examples supersede a universal level-one arrival requirement, not the shared character progression laws. No guaranteed profession or high-level arrival.
+
+No rejection or recruitment reroll upon arrival. A newcomer is an independent character, not a selectable inventory item. The operator explicitly allows the possibility of killing an arrival; ordinary combat, death and applicable crime rules must resolve that act, without a recruitment-specific punishment or omniscient witness. Whether an inhabitant can voluntarily depart, be expelled, or move between settlements is open. No automatic replacement policy is approved.
 
 ### Kinship, death and succession
 
@@ -106,6 +118,12 @@ Gods are real, procedurally generated participants. Their domains and expression
 Later you might put an apprentice at that same bench. Automated work can vary inside the worker's capabilities. The apprentice uses tools, stock and time, gains relevant experience and produces goods that can reach the shelves. You may train the apprentice, do the difficult orders yourself or leave town. Leaving preserves the accomplishment of establishing the shop. **Open Q31** asks how badly the enterprise itself can fare, including whether mismanagement can cost you ownership.
 
 **Interview scope.** The intended material culture reaches from mining, forestry, farming and animal husbandry through weapons, armor, textiles, dyeing, tailoring, carpentry, furniture and building. Kitchens, breweries and taverns give growers and carriers customers. Alchemy, magical research and item creation need their own inputs and expertise. Transport and trade connect these activities. The writing obligation eventually reaches the garment, its cloth and its dye. The first recipe that needs cloth tells us which entries to write first. Separate profession titles for enchanting and civil engineering remain open.
+
+### Governing a place
+
+**Interview · Q24, 23 December.** A player may choose a life as mayor, manage population, assign work and participate in settlement governance and elections. The player may delegate infrastructure and administrative responsibilities to appointed people. A city-builder-like experience is an intended possibility within the same world, not a mandatory career. Founder authority, elected authority, ownership, eligibility, election procedure, terms, removal, worker consent and voluntary departure remain open. In particular, losing an election and becoming an ordinary citizen was asked but not answered. Do not treat founding a settlement as permanent political entitlement or its automatic forfeiture.
+
+**Proposal.** Reuse population, work, construction, economic and security rules to support administration rather than creating a separate city-builder simulation. A mayoral role should expose meaningful staffing and resource decisions; exact interfaces and authority limits are not approved.
 
 ### Where the last sword went
 
@@ -157,7 +175,11 @@ The commander has a body on the field. From horseback you can ride to a position
 
 ### Where to draw the first boundary
 
-For the first integrated paper exercise, follow one workshop, one household, one other settlement and one disputed delivery. Keep only the people, goods and locations needed to make the decisions intelligible. Write a quiet day, a failed day and a day seen through someone else's eyes. Add one encounter with two autonomous companions once these accounts agree. Demonstrate the effect of a better route next. Reserve the recognizable workshop abroad as a later test of the full promise.
+**Revised proposal · survival-first scope.** Start the experiential paper sequence with one founder, food, shelter, a bed and one delayed arrival. Then follow one workshop, one household, one other settlement and one disputed delivery. Keep only the people, goods and locations needed to make the decisions intelligible. Write a quiet day, a failed day and a day seen through someone else's eyes. Add one encounter with two autonomous companions once these accounts agree. Demonstrate the effect of a better route next. Reserve the recognizable workshop abroad as a later test of the full promise.
+
+The player-facing complexity can grow with the settlement: personal survival, shared work, delegated production, then administration and security as circumstances warrant. This does not prove that distant settlements are computationally free or that their rules can be omitted. Population examples up to five thousand are design illustrations, not performance commitments. Weighted character generation is a candidate for a relatively bounded mechanism; staffing, scheduling, pathfinding, history and political behavior at scale remain unmeasured.
+
+**Proposed paper tests.** A bed without sufficient food cannot qualify; a qualifying arrival is delayed; a pre-built arrival cannot be rejected or customized; a mismatched recruit creates a staffing decision rather than a reroll; a delegated building order obeys ordinary construction rules. Test duplicate bed claims, destroyed beds, changed food availability during transit and a founder absent at arrival. Expected outcomes for these edge cases remain open. No simulation has been run.
 
 Protect the ability to act personally, delegate real work, live through another family member and return to consequences. Reduce the number of concurrent settlements, trades, designs, spells and combatants first. A smaller map still has to let a player dig under a building. A smaller economy still has to explain where the chair came from. These limits describe a proposed proof of the design. They set no release scope.
 
@@ -271,7 +293,7 @@ Take one question per conversation step. Each needs its own comparison before a 
 
 | ID | Decision to prepare | Why the answer changes the prose |
 | --- | --- | --- |
-| Q24 | Can a player character hold formal civil office? | Separate founding authority, appointment, succession and the reach of an office. |
+| Q24 | **Answered in principle:** player may hold formal civil office and manage settlement population/work. | Election loss, founder rights, ownership, appointment, succession and authority limits remain open. |
 | Q25 | Can one labyrinth span novice to epic danger, or do sites have distinct ranges? | Determines how expeditions, warnings, retreat and resupply are written. |
 | Q26 | Does destroying a deep source permanently end its output while wanderers and other sources persist? | Determines what a cleared place means years later. |
 | Q27 | Is the reference machine a minimum, a target or just a comparison point? | Sets conditions for later performance evidence. |
@@ -298,7 +320,7 @@ Take one question per conversation step. Each needs its own comparison before a 
 
 ### Immediate writing assignments
 
-**First, reconcile the foundation.** Review the five pending amendments against main. Recover the interview-only decisions in sections 2–5 as individually traceable entries. Flag any disagreement over saved histories, skill allocation, eligibility or ownership. Keep Q23 as the next interview question while authors continue work that does not depend on its answer.
+**First, reconcile the foundation.** Review the five pending amendments against main. Recover the interview-only decisions in sections 2–5 as individually traceable entries. Flag any disagreement over saved histories, skill allocation, eligibility or ownership. Keep Q23 unresolved; Q24 is answered in principle. Resume with one open question (Q23 or the outstanding election-loss follow-up) at a time while authors continue work that does not depend on its answer.
 
 **Then finish the necessary Volume I rules.** Chapter 02 owes the distinction between rejected intent, failed effort and success in a complete resolution record. Section 01.08 owes a test for support, unsupported projections, changed foundations and the assembled structure. Section 01.18 owes the account of transformations, reservations, custody, waste and recovery. Connect them to time, mass, knowledge and exertion. Each needs an example that could fail.
 
